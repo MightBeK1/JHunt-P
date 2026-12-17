@@ -1,0 +1,13 @@
+out/
+*.class
+__pycache__/
+*.pyc
+.godot/
+.vscode/
+.DS_Store
+.env
+.env.*
+data/
+ledger.properties
+settings.properties
+sources.txt

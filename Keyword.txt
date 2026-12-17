@@ -1,0 +1,1113 @@
+python
+java
+javascript
+typescript
+c
+c++
+c#
+go
+golang
+rust
+ruby
+php
+swift
+kotlin
+scala
+dart
+objective-c
+perl
+lua
+r
+matlab
+julia
+haskell
+erlang
+elixir
+f#
+clojure
+groovy
+visual basic
+cobol
+fortran
+assembly
+html
+css
+sass
+scss
+less
+jsx
+tsx
+webassembly
+sql
+t-sql
+pl/sql
+nosql
+graphql
+cypher
+sparql
+mdx
+bash
+shell
+zsh
+powershell
+batch
+awk
+sed
+yaml
+json
+xml
+toml
+markdown
+hcl
+react
+react native
+next.js
+vue.js
+nuxt.js
+angular
+svelte
+sveltekit
+solid.js
+ember.js
+backbone.js
+jquery
+alpine.js
+astro
+remix
+preact
+lit
+stencil
+tailwind css
+bootstrap
+material ui
+chakra ui
+ant design
+styled components
+emotion
+radix ui
+shadcn/ui
+figma
+redux
+zustand
+mobx
+recoil
+jotai
+vuex
+pinia
+ngrx
+context api
+webpack
+vite
+rollup
+parcel
+esbuild
+turbopack
+babel
+swc
+django
+flask
+fastapi
+pyramid
+tornado
+starlette
+celery
+sqlalchemy
+pydantic
+pytest
+express.js
+nestjs
+fastify
+koa
+hapi
+meteor
+socket.io
+prisma
+sequelize
+typeorm
+mongoose
+spring
+spring boot
+spring cloud
+hibernate
+jpa
+micronaut
+quarkus
+vert.x
+maven
+gradle
+asp.net core
+.net framework
+entity framework
+blazor
+wpf
+winforms
+linq
+gin
+echo
+fiber
+chi
+gorm
+ruby on rails
+sinatra
+hanami
+laravel
+symfony
+codeigniter
+wordpress
+drupal
+actix
+axum
+rocket
+tokio
+play framework
+akka
+cats
+zio
+phoenix
+liveview
+postgresql
+mysql
+mariadb
+oracle db
+microsoft sql server
+sqlite
+amazon aurora
+cockroachdb
+yugabytedb
+ibm db2
+sap hana
+mongodb
+couchdb
+couchbase
+firestore
+dynamodb
+redis
+memcached
+riak
+etcd
+aerospike
+cassandra
+hbase
+scylladb
+bigtable
+neo4j
+amazon neptune
+arangodb
+janusgraph
+tigergraph
+elasticsearch
+opensearch
+solr
+algolia
+meilisearch
+typesense
+influxdb
+timescaledb
+prometheus
+victoriametrics
+questdb
+clickhouse
+snowflake
+bigquery
+redshift
+databricks
+apache druid
+apache pinot
+duckdb
+pinecone
+weaviate
+qdrant
+milvus
+chroma
+pgvector
+faiss
+aws
+ec2
+s3
+lambda
+ecs
+eks
+fargate
+rds
+dynamodb
+aurora
+cloudfront
+route 53
+iam
+vpc
+sqs
+sns
+kinesis
+glue
+athena
+sagemaker
+bedrock
+cloudformation
+cdk
+step functions
+api gateway
+cognito
+secrets manager
+cloudwatch
+ebs
+efs
+azure
+azure vm
+aks
+azure functions
+app service
+blob storage
+cosmos db
+azure sql
+service bus
+event hub
+logic apps
+azure devops
+arm templates
+bicep
+entra id
+azure ad
+azure monitor
+gcp
+compute engine
+gke
+cloud run
+cloud functions
+cloud storage
+cloud sql
+spanner
+pub/sub
+dataflow
+dataproc
+vertex ai
+cloud build
+cloud deploy
+oracle cloud
+oci
+ibm cloud
+alibaba cloud
+digitalocean
+linode
+heroku
+vercel
+netlify
+render
+railway
+fly.io
+cloudflare workers
+docker
+docker compose
+podman
+containerd
+kubernetes
+helm
+kustomize
+openshift
+rancher
+nomad
+docker swarm
+istio
+linkerd
+consul
+envoy
+traefik
+nginx
+haproxy
+apache
+jenkins
+gitlab ci/cd
+github actions
+circleci
+travis ci
+teamcity
+bamboo
+argocd
+fluxcd
+spinnaker
+tekton
+drone
+buildkite
+terraform
+pulumi
+ansible
+chef
+puppet
+saltstack
+crossplane
+artifactory
+nexus
+harbor
+ecr
+gcr
+acr
+quay
+application security
+network security
+cloud security
+endpoint security
+information security
+infosec
+operational security
+opsec
+identity and access management
+iam
+governance risk and compliance
+grc
+security operations
+secops
+devsecops
+threat intelligence
+incident response
+digital forensics
+malware analysis
+reverse engineering
+penetration testing
+red team
+blue team
+purple team
+zero trust
+defense in depth
+nist csf
+nist 800-53
+nist 800-171
+iso 27001
+iso 27002
+soc 2
+pci dss
+hipaa
+gdpr
+ccpa
+fedramp
+fisma
+cis controls
+mitre att&ck
+mitre d3fend
+owasp top 10
+owasp asvs
+owasp samm
+csa ccm
+cobit
+itil
+sql injection
+xss
+cross-site scripting
+csrf
+ssrf
+xxe
+rce
+lfi
+rfi
+idor
+privilege escalation
+lateral movement
+phishing
+spear phishing
+ransomware
+malware
+trojan
+rootkit
+keylogger
+botnet
+ddos
+mitm
+dns spoofing
+arp poisoning
+session hijacking
+zero-day
+cve
+cvss
+cwe
+burp suite
+owasp zap
+metasploit
+nmap
+wireshark
+nessus
+qualys
+openvas
+nikto
+sqlmap
+hydra
+john the ripper
+hashcat
+aircrack-ng
+responder
+bloodhound
+mimikatz
+cobalt strike
+empire
+sliver
+ghidra
+ida pro
+radare2
+volatility
+autopsy
+sleuth kit
+yara
+sigma
+suricata
+snort
+zeek
+splunk
+elk stack
+wazuh
+graylog
+siem
+soar
+ids
+ips
+waf
+edr
+xdr
+mdr
+dlp
+casb
+sase
+vpn
+pki
+tls
+ssl
+mtls
+oauth
+oidc
+saml
+jwt
+mfa
+sso
+rbac
+abac
+pam
+hsm
+kms
+secrets management
+encryption at rest
+encryption in transit
+hashing
+salting
+symmetric encryption
+asymmetric encryption
+aes
+rsa
+ecc
+diffie-hellman
+sha-256
+bcrypt
+argon2
+oscp
+osce
+oswe
+osep
+osed
+gpen
+gwapt
+gxpn
+ceh
+cissp
+cism
+cisa
+crisc
+security+
+cysa+
+pentest+
+casp+
+aws security specialty
+ccsp
+risk assessment
+threat modeling
+stride
+dread
+pasta
+attack surface analysis
+vulnerability management
+patch management
+secure sdlc
+sast
+dast
+iast
+sca
+rasp
+code review
+security champion
+bug bounty
+responsible disclosure
+tabletop exercise
+business continuity
+disaster recovery
+apache airflow
+dagster
+prefect
+luigi
+apache nifi
+apache beam
+dbt
+fivetran
+airbyte
+talend
+informatica
+matillion
+stitch
+meltano
+hadoop
+hdfs
+mapreduce
+apache spark
+pyspark
+spark sql
+apache flink
+apache storm
+apache kafka
+kafka streams
+ksql
+apache pulsar
+apache hive
+apache hbase
+apache impala
+presto
+trino
+apache drill
+parquet
+orc
+avro
+csv
+delta lake
+apache iceberg
+apache hudi
+tableau
+power bi
+looker
+qlik
+metabase
+superset
+redash
+grafana
+mode
+sigma
+hex
+tensorflow
+pytorch
+keras
+scikit-learn
+xgboost
+lightgbm
+catboost
+hugging face transformers
+langchain
+llamaindex
+mlflow
+kubeflow
+databricks ml
+weights & biases
+neptune.ai
+onnx
+tensorrt
+opencv
+nltk
+spacy
+gensim
+supervised learning
+unsupervised learning
+reinforcement learning
+deep learning
+neural networks
+cnn
+rnn
+lstm
+gru
+transformer
+attention mechanism
+bert
+gpt
+fine-tuning
+rag
+embeddings
+vector search
+prompt engineering
+feature engineering
+model drift
+hyperparameter tuning
+cross-validation
+regularization
+overfitting
+gradient descent
+backpropagation
+mlops
+llmops
+tcp/ip
+udp
+http
+https
+http/2
+http/3
+quic
+dns
+dhcp
+ftp
+sftp
+ssh
+smtp
+imap
+pop3
+snmp
+ldap
+kerberos
+radius
+tacacs+
+bgp
+ospf
+eigrp
+rip
+mpls
+vlan
+vxlan
+sdn
+sd-wan
+nat
+pat
+subnetting
+cidr
+load balancing
+reverse proxy
+cdn
+firewall
+proxy
+socks
+websocket
+grpc
+rest
+soap
+rpc
+unit testing
+integration testing
+end-to-end testing
+regression testing
+smoke testing
+sanity testing
+load testing
+stress testing
+performance testing
+chaos engineering
+mutation testing
+fuzz testing
+property-based testing
+contract testing
+snapshot testing
+a/b testing
+tdd
+bdd
+ddd
+atdd
+jest
+mocha
+chai
+jasmine
+vitest
+cypress
+playwright
+puppeteer
+selenium
+webdriverio
+appium
+testng
+junit
+mockito
+unittest
+robot framework
+postman
+newman
+soapui
+k6
+jmeter
+gatling
+locust
+vegeta
+artillery
+testrail
+zephyr
+qtest
+git
+github
+gitlab
+bitbucket
+azure repos
+svn
+mercurial
+perforce
+branching
+merging
+rebasing
+cherry-pick
+pull request
+merge request
+commit
+stash
+tag
+submodule
+monorepo
+trunk-based development
+gitflow
+feature flags
+jira
+confluence
+linear
+asana
+trello
+notion
+monday.com
+clickup
+slack
+microsoft teams
+miro
+lucidchart
+mvc
+mvvm
+mvp
+microservices
+monolith
+modular monolith
+serverless
+event-driven architecture
+soa
+hexagonal architecture
+clean architecture
+onion architecture
+cqrs
+event sourcing
+saga pattern
+circuit breaker
+bulkhead
+strangler fig
+sidecar
+ambassador
+adapter
+bff
+backend for frontend
+api gateway
+service mesh
+choreography
+orchestration
+solid
+dry
+kiss
+yagni
+separation of concerns
+dependency injection
+inversion of control
+composition over inheritance
+law of demeter
+fail-fast
+idempotency
+eventual consistency
+cap theorem
+acid
+base
+twelve-factor app
+rest
+graphql
+grpc
+websocket
+webhooks
+soap
+json-rpc
+trpc
+openapi
+swagger
+asyncapi
+swiftui
+uikit
+combine
+core data
+core animation
+xcode
+cocoapods
+carthage
+swift package manager
+testflight
+app store connect
+jetpack compose
+android sdk
+room
+retrofit
+coroutines
+flow
+dagger
+hilt
+firebase
+google play console
+flutter
+xamarin
+.net maui
+ionic
+capacitor
+cordova
+nativescript
+expo
+unity
+unreal engine
+godot
+gamemaker
+cryengine
+source engine
+cocos2d
+game loop
+ecs
+entity component system
+shaders
+hlsl
+glsl
+opengl
+vulkan
+directx
+metal
+physics engine
+collision detection
+pathfinding
+procedural generation
+multiplayer networking
+netcode
+frame rate
+draw calls
+lod
+linux
+unix
+windows
+macos
+bsd
+solaris
+aix
+ubuntu
+debian
+centos
+rhel
+fedora
+arch
+alpine
+amazon linux
+suse
+kernel
+system calls
+processes
+threads
+concurrency
+parallelism
+async/await
+coroutines
+mutex
+semaphore
+deadlock
+race condition
+memory management
+garbage collection
+virtual memory
+paging
+caching
+cpu scheduling
+ipc
+signals
+file systems
+posix
+rtos
+freertos
+zephyr
+vxworks
+qnx
+arm
+cortex-m
+risc-v
+fpga
+verilog
+vhdl
+jtag
+i2c
+spi
+uart
+can bus
+mqtt
+gpio
+agile
+scrum
+kanban
+safe
+lean
+xp
+extreme programming
+waterfall
+spotify model
+product owner
+scrum master
+sprint planning
+daily standup
+retrospective
+backlog grooming
+user story
+epic
+spike
+velocity
+burndown chart
+definition of done
+stakeholder management
+cross-functional collaboration
+mentorship
+pair programming
+mob programming
+tech lead
+staff engineer
+principal engineer
+communication
+collaboration
+problem-solving
+critical thinking
+ownership
+accountability
+adaptability
+time management
+prioritization
+documentation
+knowledge sharing
+empathy
+conflict resolution
+presentation skills
+written communication
+asynchronous communication
+remote collaboration
+aws solutions architect
+aws developer
+aws devops engineer
+azure administrator
+azure solutions architect
+azure developer
+gcp associate cloud engineer
+gcp professional cloud architect
+gcp professional data engineer
+cka
+ckad
+cks
+terraform associate
+hashicorp vault associate
+cissp
+cism
+cisa
+crisc
+ceh
+oscp
+gcih
+gcia
+gcfa
+gcfe
+gnfa
+ccsp
+csslp
+google professional ml engineer
+aws ml specialty
+azure ai engineer
+databricks certified
+snowpro
+cdmp
+tensorflow developer
+pmp
+capm
+pmi-acp
+csm
+cspo
+psm
+safe agilist
+prince2
+ccna
+ccnp
+ccie
+jncia
+jncis
+jncip
+network+
+oracle ocp
+mongodb certified
+postgresql certified
+snowflake snowpro
+architected
+designed
+developed
+engineered
+implemented
+built
+deployed
+automated
+optimized
+refactored
+migrated
+scaled
+integrated
+orchestrated
+containerized
+provisioned
+monitored
+debugged
+troubleshot
+resolved
+maintained
+upgraded
+patched
+secured
+hardened
+audited
+tested
+validated
+documented
+mentored
+led
+owned
+drove
+delivered
+launched
+shipped
+reduced
+improved
+increased
+accelerated
+streamlined
+eliminated
+standardized
+modernized
+transformed
+distributed systems
+high availability
+fault tolerance
+scalability
+horizontal scaling
+vertical scaling
+latency optimization
+throughput
+observability
+telemetry
+tracing
+distributed tracing
+instrumentation
+sli
+slo
+sla
+error budget
+incident management
+postmortem
+root cause analysis
+on-call
+runbook
+playbook
+capacity planning
+cost optimization
+finops
+platform engineering
+internal developer platform
+golden path
+developer experience
+devex
+dora metrics
+lead time
+deployment frequency
+mttr
+change failure rate
+build
+implement
+testing
+optimise
+refactor
+improve
+enjoy
+collaborating
